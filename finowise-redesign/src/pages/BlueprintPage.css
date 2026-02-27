@@ -1,0 +1,122 @@
+.bp-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 48px;
+  align-items: start;
+}
+
+.bp-heading {
+  font-size: clamp(20px, 2.5vw, 28px);
+  font-weight: 700;
+  margin-bottom: 20px;
+  border-left: 4px solid var(--red);
+  padding-left: 16px;
+}
+
+.bp-desc {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+
+.bp-cta { margin-top: 8px; }
+
+.bp-features, .bp-process { margin-top: 44px; }
+
+.bp-section-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text);
+}
+
+.bp-features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.bp-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.bpf-icon {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700;
+  flex-shrink: 0;
+}
+
+.bp-process-steps {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.bp-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bps-num {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  background: var(--red);
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 700;
+  flex-shrink: 0;
+}
+
+.bps-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.bps-arrow {
+  color: var(--text-muted);
+  font-size: 18px;
+}
+
+/* Sidebar */
+.bp-sidebar-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--red);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 24px;
+}
+
+.bpsc-title { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+.bpsc-desc { font-size: 13.5px; color: var(--text-muted); margin-bottom: 20px; line-height: 1.7; }
+
+.bpsc-contact { margin-bottom: 20px; }
+.bpsc-item { font-size: 13.5px; color: var(--text); margin-bottom: 8px; font-weight: 500; }
+
+.bp-sidebar-img img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  height: 200px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .bp-layout { grid-template-columns: 1fr; }
+  .bp-features-grid { grid-template-columns: 1fr; }
+  .bp-sidebar { display: none; }
+  .bp-process-steps { flex-direction: column; align-items: flex-start; }
+  .bps-arrow { transform: rotate(90deg); }
+}

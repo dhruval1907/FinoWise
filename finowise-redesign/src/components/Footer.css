@@ -1,0 +1,121 @@
+.footer { background: #0A2233; }
+
+.footer-main { padding: 60px 0 40px; }
+
+.footer-logo-wrap { margin-bottom: 36px; }
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-offices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 28px 40px;
+  margin-bottom: 36px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.office-city {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #1F8A70;
+  margin-bottom: 8px;
+}
+
+.office-address,
+.office-phone {
+  font-size: 12px;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.7;
+}
+
+.office-phone { margin-top: 6px; color: rgba(255,255,255,0.55); }
+
+.footer-links-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-link {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  padding: 5px 0;
+  transition: color 0.2s;
+}
+.footer-link:hover { color: #1F8A70; }
+
+.footer-regulatory {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 24px;
+}
+
+.reg-link {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.4);
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 5px 12px;
+  border-radius: 4px;
+  transition: all 0.2s;
+  letter-spacing: 0.5px;
+}
+.reg-link:hover {
+  color: #fff;
+  border-color: rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.05);
+}
+
+/* Disclaimer */
+.footer-disclaimer {
+  background: rgba(0,0,0,0.2);
+  padding: 20px 0;
+}
+
+.footer-disclaimer p {
+  font-size: 11px;
+  color: rgba(255,255,255,0.3);
+  line-height: 1.8;
+}
+
+/* Bottom */
+.footer-bottom {
+  background: rgba(0,0,0,0.3);
+  padding: 16px 0;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-bottom p {
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-bottom-links a {
+  font-size: 11.5px;
+  color: rgba(255,255,255,0.3);
+  transition: color 0.2s;
+}
+.footer-bottom-links a:hover { color: rgba(255,255,255,0.6); }
+
+@media (max-width: 768px) {
+  .footer-bottom-inner { flex-direction: column; align-items: flex-start; }
+  .footer-offices { grid-template-columns: 1fr 1fr; }
+}

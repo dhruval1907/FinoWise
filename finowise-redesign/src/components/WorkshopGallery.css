@@ -1,0 +1,119 @@
+.workshop-section { background: #fff; }
+
+.workshop-heading {
+  font-size: clamp(22px, 3.5vw, 34px);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.workshop-slider {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.workshop-track {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.workshop-slide {
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: all 0.4s ease;
+  flex-shrink: 0;
+}
+
+.workshop-slide.center {
+  width: 45%;
+  box-shadow: var(--shadow-lg);
+  z-index: 2;
+}
+
+.workshop-slide.side {
+  width: 25%;
+  opacity: 0.55;
+  filter: brightness(0.85);
+}
+
+.workshop-slide img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.workshop-slide.center img { height: 260px; }
+
+.workshop-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.9);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s;
+}
+.workshop-arrow:hover { background: var(--red); color: #fff; border-color: var(--red); }
+.workshop-arrow.left  { left: 0; }
+.workshop-arrow.right { right: 0; }
+
+.workshop-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.workshop-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: var(--border);
+  cursor: pointer;
+  transition: all 0.2s;
+  padding: 0;
+}
+.workshop-dot.active { background: var(--red); transform: scale(1.2); }
+
+/* CTA Banner */
+.workshop-cta-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 40px;
+  box-shadow: var(--shadow-sm);
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.wcta-text p { font-size: 14.5px; color: var(--text-muted); }
+.wcta-highlight {
+  font-size: 17px !important;
+  font-weight: 600;
+  color: var(--red) !important;
+  margin-top: 4px;
+}
+
+.wcta-btn { padding: 13px 28px; white-space: nowrap; font-size: 12px; }
+
+@media (max-width: 768px) {
+  .workshop-slide.side { display: none; }
+  .workshop-slide.center { width: 90%; }
+  .workshop-cta-banner { flex-direction: column; text-align: center; padding: 24px 20px; }
+}

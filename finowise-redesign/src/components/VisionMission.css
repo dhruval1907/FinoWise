@@ -1,0 +1,71 @@
+.vm-section { background: #F5F7FA; position: relative; overflow: hidden; }
+.vm-bg-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 80% 50%, rgba(31,138,112,0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.vm-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0B3C5D;
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.vm-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.vm-block {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 20px rgba(11,60,93,0.07);
+}
+
+.vm-image-wrap { flex-shrink: 0; }
+
+.vm-circle-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #E8EDF2;
+}
+
+.vm-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #1F8A70;
+  margin-bottom: 10px;
+}
+
+.vm-desc {
+  font-size: 14.5px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.vm-divider {
+  width: 40px;
+  height: 3px;
+  background: #1F8A70;
+  border-radius: 2px;
+  margin-top: 16px;
+}
+
+.mission-text { flex: 1; }
+
+@media (max-width: 768px) {
+  .vm-grid { grid-template-columns: 1fr; }
+  .vm-block { flex-direction: column; text-align: center; }
+}

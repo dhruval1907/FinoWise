@@ -1,0 +1,142 @@
+/* ================================================
+   FINOWISE CINEMATIC INTRO ANIMATION
+   Background: Navy blue gradient
+   Text: Bold FINOWISE with green glow + light sweep
+================================================ */
+
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: linear-gradient(135deg, #0B3C5D 0%, #092A44 60%, #061C30 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: opacity 0.8s ease;
+}
+
+.intro-overlay.intro-fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Particle system */
+.intro-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.intro-particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: rgba(31, 138, 112, 0.6);
+  animation: particleDrift ease-in-out infinite;
+}
+
+@keyframes particleDrift {
+  0%, 100% { opacity: 0; transform: translateY(0) scale(0.5); }
+  50% { opacity: 1; transform: translateY(-20px) scale(1); }
+}
+
+/* Main content */
+.intro-content {
+  position: relative;
+  text-align: center;
+}
+
+/* Brand name */
+.intro-brand {
+  display: flex;
+  gap: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.intro-letter {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(64px, 12vw, 120px);
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 8px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: letterReveal 0.6s ease-out forwards;
+  text-shadow:
+    0 0 20px rgba(31, 138, 112, 0.4),
+    0 0 40px rgba(31, 138, 112, 0.2),
+    0 4px 24px rgba(0,0,0,0.5);
+  filter: drop-shadow(0 0 8px rgba(31, 138, 112, 0.5));
+}
+
+@keyframes letterReveal {
+  0% { opacity: 0; transform: translateY(30px); }
+  60% { opacity: 1; transform: translateY(-4px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Light sweep */
+.intro-sweep {
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    105deg,
+    transparent 30%,
+    rgba(255,255,255,0.08) 50%,
+    rgba(255,255,255,0.18) 55%,
+    rgba(255,255,255,0.08) 60%,
+    transparent 80%
+  );
+  animation: lightSweep 0.9s ease-in-out forwards;
+  pointer-events: none;
+}
+
+@keyframes lightSweep {
+  0% { left: -60%; opacity: 0; }
+  10% { opacity: 1; }
+  100% { left: 110%; opacity: 0.5; }
+}
+
+/* Tagline */
+.intro-tagline {
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.intro-tagline-text {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(9px, 1.2vw, 13px);
+  font-weight: 500;
+  letter-spacing: 6px;
+  color: rgba(31, 138, 112, 0.9);
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateY(12px);
+  animation: taglineReveal 0.6s 1.8s ease-out forwards;
+}
+
+@keyframes taglineReveal {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Green accent underline glow */
+.intro-content::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #1F8A70, transparent);
+  margin: 12px auto 0;
+  animation: underlineGrow 0.8s 1.4s ease-out forwards;
+}
+
+@keyframes underlineGrow {
+  to { width: 80%; }
+}

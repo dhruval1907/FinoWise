@@ -1,0 +1,101 @@
+.meaning-section { background: #FFFFFF; }
+
+.meaning-heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0B3C5D;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.meaning-sub {
+  text-align: center;
+  color: #666;
+  margin-bottom: 60px;
+  font-size: 15px;
+}
+
+.meaning-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.meaning-fin {
+  font-size: 36px;
+  font-weight: 800;
+  color: #0B3C5D;
+  letter-spacing: 8px;
+  margin-bottom: 28px;
+}
+
+.meaning-words { display: flex; flex-direction: column; gap: 20px; margin-bottom: 28px; }
+
+.meaning-word { display: flex; align-items: flex-start; gap: 14px; }
+
+.mw-key {
+  font-size: 18px;
+  font-weight: 800;
+  min-width: 60px;
+  flex-shrink: 0;
+}
+.mw-key.red { color: #0B3C5D; }
+.mw-key.teal { color: #1F8A70; }
+
+.mw-desc { font-size: 14.5px; color: #555; line-height: 1.7; padding-top: 2px; }
+
+.meaning-final {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.8;
+  padding: 20px;
+  background: #F5F7FA;
+  border-left: 3px solid #1F8A70;
+  border-radius: 0 8px 8px 0;
+}
+
+.meaning-dots { display: flex; gap: 6px; margin-top: 20px; }
+.meaning-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1F8A70;
+  opacity: 0.3;
+}
+.meaning-dots span:first-child { opacity: 1; }
+
+/* Right visual */
+.meaning-visual { display: flex; justify-content: center; }
+
+.meaning-logo-card {
+  background: linear-gradient(135deg, #0B3C5D 0%, #092A44 100%);
+  border-radius: 20px;
+  padding: 48px 56px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(11,60,93,0.2);
+}
+
+.mlc-icon { margin-bottom: 20px; }
+
+.mlc-name {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.mlc-name span:first-child { color: #fff; }
+.mlc-name span:last-child { color: #1F8A70; }
+
+.mlc-sub {
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  color: rgba(255,255,255,0.4);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .meaning-grid { grid-template-columns: 1fr; }
+  .meaning-visual { order: -1; }
+}

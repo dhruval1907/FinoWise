@@ -1,0 +1,140 @@
+/* ================================================
+   USP SECTION - Scroll-triggered card pop-out
+================================================ */
+
+.usp-section {
+  overflow: hidden;
+}
+
+.usp-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0B3C5D;
+  text-align: center;
+  margin-bottom: 12px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.usp-sub {
+  text-align: center;
+  color: #666;
+  font-size: 15px;
+  max-width: 520px;
+  margin: 0 auto 56px;
+  line-height: 1.7;
+}
+
+.usp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Card base state — hidden, shifted down */
+.usp-card {
+  background: #FFFFFF;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(11,60,93,0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease-in-out, transform 0.6s ease-in-out, box-shadow 0.3s ease;
+}
+
+/* Revealed state */
+.usp-card.usp-card-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hover lift */
+.usp-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 36px rgba(11,60,93,0.12);
+}
+
+/* Override hover for non-visible (shouldn't happen but safety) */
+.usp-card:not(.usp-card-visible):hover {
+  transform: translateY(40px);
+}
+
+.usp-card-img {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+}
+
+.usp-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.usp-card:hover .usp-card-img img {
+  transform: scale(1.04);
+}
+
+.usp-card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #0B3C5D;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.usp-card-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.usp-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0B3C5D;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.usp-card-desc {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.usp-know-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #1F8A70;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: gap 0.2s ease;
+}
+.usp-know-more:hover {
+  gap: 10px;
+  color: #176f5a;
+}
+
+@media (max-width: 900px) {
+  .usp-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .usp-grid { grid-template-columns: 1fr; }
+  .usp-heading { font-size: 24px; }
+}
